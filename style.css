@@ -1,0 +1,64 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+    background-color: #f4efff;
+    color: #383737;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.nav-link {
+    color: #4c4c8a;
+}
+.nav-link:hover {
+    color: #7c63c5;
+}
+
+/* TITULOS */
+h1, h2, h3, h5 {
+    color: #6a5acd;
+}
+
+/* CARDS */
+.producto-card {
+    border-radius: 12px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.producto-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.precio {
+    color: #492580;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #d8e8ff;
+    color: #4c4c8a;
+}
+.footer a {
+    color: #492580;
+    text-decoration: none;
+    font-weight: 600;
+}
+.footer a:hover {
+    color: #7c63c5;
+}
+
+/* BOTONES */
+.btn-primary {
+    background-color: #6754a3;
+    border: none;
+}
+.btn-primary:hover {
+    background-color: #7c63c5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    .producto-card img { height: auto; }
+}
